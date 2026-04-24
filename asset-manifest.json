@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/lankacart/static/css/main.c543f6a1.css",
+    "main.js": "/lankacart/static/js/main.d8e8e1ce.js",
+    "static/js/453.8bc0c8f0.chunk.js": "/lankacart/static/js/453.8bc0c8f0.chunk.js",
+    "index.html": "/lankacart/index.html",
+    "main.c543f6a1.css.map": "/lankacart/static/css/main.c543f6a1.css.map",
+    "main.d8e8e1ce.js.map": "/lankacart/static/js/main.d8e8e1ce.js.map",
+    "453.8bc0c8f0.chunk.js.map": "/lankacart/static/js/453.8bc0c8f0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c543f6a1.css",
+    "static/js/main.d8e8e1ce.js"
+  ]
+}
